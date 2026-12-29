@@ -1,0 +1,130 @@
+<!DOCTYPE HTML>
+
+<html lang="id">
+
+<head>
+    <title>FSD &amp; TSD POS Iman Jaya - Portofolio</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <noscript>
+        <link rel="stylesheet" href="assets/css/noscript.css" />
+    </noscript>
+</head>
+
+<body class="is-preload">
+
+    <!-- Wrapper -->
+    <div id="wrapper">
+
+        <!-- Header -->
+        <header id="header">
+            <a href="index.html" class="logo">Portofolio</a>
+        </header>
+
+        <!-- Nav -->
+        
+
+        <!-- Main -->
+        <div id="main">
+
+            <!-- Post -->
+            <ul class="actions">
+                <li><a href="index.html" class="button">&larr; Kembali</a></li>
+            </ul>
+            <section class="post">
+<header class="major"><h1>FSD &amp; TSD POS Iman Jaya</h1><p>Spesifikasi fungsional dan teknis sistem Point of Sales toko kue.</p></header>
+<ul class="actions"><li><a href="project3.html" class="button">&larr; Kembali ke proyek</a></li></ul>
+<h2>1. Ringkasan</h2>
+<p>FSD (Functional Specification Document) menjelaskan apa yang dilakukan sistem. TSD (Technical Specification Document) menjelaskan cara sistem dibangun. Dokumen ini disusun setelah aplikasi dibuat, untuk mendokumentasikan POS Toko Kue Iman Jaya.</p><p><strong>Cakupan:</strong> master data, pembelian, penjualan, laporan, stok, dan pengguna.</p>
+<h2>2. FSD: hak akses</h2>
+<div class="table-wrapper"><table><thead><tr><th>Fitur</th><th>Admin</th><th>Pemilik toko</th><th>Kasir</th></tr></thead><tbody><tr><td>Login</td><td>Ya</td><td>Ya</td><td>Ya</td></tr><tr><td>Kelola supplier, customer, barang</td><td>Ya</td><td>Ya</td><td>Tidak</td></tr><tr><td>Transaksi penjualan</td><td>Ya</td><td>Ya</td><td>Ya</td></tr><tr><td>Transaksi pembelian</td><td>Ya</td><td>Ya</td><td>Tidak</td></tr><tr><td>Laporan</td><td>Ya</td><td>Ya</td><td>Tidak</td></tr><tr><td>Kelola pengguna</td><td>Ya</td><td>Tidak</td><td>Tidak</td></tr></tbody></table></div>
+<h3>Use case diagram</h3>
+<p>Diagram ini menunjukkan fitur yang dapat dipakai setiap aktor: Admin, Pemilik toko, dan Kasir.</p>
+<a href="images/ij-usecase.png" class="image fit" target="_blank" style="max-width:22em;margin-left:auto;margin-right:auto;"><img src="images/ij-usecase.png" alt="Use case diagram" /></a>
+<p style="text-align: center;">Use case diagram</p>
+<h2>3. FSD: kebutuhan fungsional</h2>
+<div class="table-wrapper"><table><thead><tr><th>Kode</th><th>Kebutuhan</th><th>Penjelasan</th></tr></thead><tbody><tr><td>FR-01</td><td>Login</td><td>Pengguna masuk dan diarahkan sesuai level aksesnya.</td></tr><tr><td>FR-02</td><td>Master data</td><td>Menambah, mengubah, dan menghapus supplier, customer, dan barang.</td></tr><tr><td>FR-03</td><td>Pembelian</td><td>Mencatat barang masuk dari supplier; stok bertambah.</td></tr><tr><td>FR-04</td><td>Penjualan</td><td>Memilih barang dan jumlah; total dan kembalian dihitung; stok berkurang.</td></tr><tr><td>FR-05</td><td>Struk</td><td>Mencetak bukti transaksi.</td></tr><tr><td>FR-06</td><td>Laporan</td><td>Menampilkan daftar dan rincian pembelian serta penjualan.</td></tr><tr><td>FR-07</td><td>Stok</td><td>Menampilkan stok, stok minimum, dan status barang.</td></tr><tr><td>FR-08</td><td>Pengguna</td><td>Admin mengelola akun dan level akses.</td></tr></tbody></table></div>
+<h2>4. FSD: alur penjualan</h2>
+<ol><li>Kasir login dan membuka menu Penjualan.</li><li>Kasir memilih customer dan barang (barcode), lalu mengisi jumlah.</li><li>Sistem menghitung subtotal dan total.</li><li>Kasir mengisi jumlah bayar; sistem menghitung kembalian.</li><li>Transaksi disimpan, stok dikurangi, dan struk dicetak.</li></ol>
+<h2>5. FSD: alur pembelian</h2>
+<ol><li>Pengguna berwenang membuka menu Pembelian.</li><li>Memilih supplier dan barang, lalu mengisi jumlah dan harga beli.</li><li>Sistem menghitung total dan menyimpan transaksi.</li><li>Stok barang bertambah.</li></ol>
+<h3>Tampilan layar</h3>
+<p><strong>Dashboard</strong> (FR-01): ringkasan data dan akses ke menu.</p>
+<a href="images/ij-dashboard.png" class="image fit" target="_blank" style="max-width:34em;margin-left:auto;margin-right:auto;"><img src="images/ij-dashboard.png" alt="Dashboard" /></a>
+<p style="text-align: center;">Dashboard</p>
+<p><strong>Pembelian barang</strong> (FR-03): pilih supplier dan barang, isi jumlah, lalu simpan.</p>
+<a href="images/ij-pembelian.png" class="image fit" target="_blank" style="max-width:34em;margin-left:auto;margin-right:auto;"><img src="images/ij-pembelian.png" alt="Pembelian barang" /></a>
+<p style="text-align: center;">Pembelian barang</p>
+<p><strong>Penjualan barang</strong> (FR-04): pilih barang, isi jumlah dan pembayaran.</p>
+<a href="images/ij-penjualan.png" class="image fit" target="_blank" style="max-width:34em;margin-left:auto;margin-right:auto;"><img src="images/ij-penjualan.png" alt="Penjualan barang" /></a>
+<p style="text-align: center;">Penjualan barang</p>
+<p><strong>Laporan penjualan</strong> (FR-06): daftar transaksi beserta tombol rincian.</p>
+<a href="images/ij-laporan.png" class="image fit" target="_blank" style="max-width:34em;margin-left:auto;margin-right:auto;"><img src="images/ij-laporan.png" alt="Laporan penjualan" /></a>
+<p style="text-align: center;">Laporan penjualan</p>
+<p><strong>Laporan stok</strong> (FR-07): jumlah stok, batas minimum, dan status.</p>
+<a href="images/ij-stok.png" class="image fit" target="_blank" style="max-width:34em;margin-left:auto;margin-right:auto;"><img src="images/ij-stok.png" alt="Laporan stok" /></a>
+<p style="text-align: center;">Laporan stok</p>
+<h2>6. TSD: arsitektur</h2>
+<p>Browser mengakses aplikasi PHP di server, dengan HTML, CSS, dan JavaScript untuk tampilan. Data disimpan di database MySQL yang dikelola lewat phpMyAdmin.</p>
+<h2>7. TSD: struktur database</h2>
+<div class="table-wrapper"><table><thead><tr><th>Tabel</th><th>Kolom</th></tr></thead><tbody><tr><td>tbl_barang</td><td>id_barang, barcode, nama_barang, harga_beli, harga_jual, stock, satuan, stock_minimal, gambar</td></tr><tr><td>tbl_supplier</td><td>id_supplier, nama, telpon, deskripsi, alamat</td></tr><tr><td>tbl_customer</td><td>id_customer, nama, telpon, alamat</td></tr><tr><td>tbl_jual_head</td><td>no_jual, tgl_jual, customer, total, keterangan, jml_bayar, kembalian</td></tr><tr><td>tbl_jual_detail</td><td>id, no_jual, tgl_jual, barcode, nama_brg, qty, harga_jual, jml_harga</td></tr><tr><td>tbl_beli_head</td><td>no_beli, tgl_beli, beserta data supplier dan total</td></tr><tr><td>tbl_beli_detail</td><td>id, no_beli, tgl_beli, kode_brg, nama_brg, qty, harga_beli, jml_harga</td></tr><tr><td>Tabel pengguna</td><td>userid, username, fullname, password, address, level, foto</td></tr></tbody></table></div>
+<p><strong>Relasi:</strong> satu transaksi (head) memiliki banyak detail; detail merujuk ke barang; penjualan merujuk ke customer; pembelian merujuk ke supplier.</p>
+<a href="images/ij-class.png" class="image fit" target="_blank" style="max-width:34em;margin-left:auto;margin-right:auto;"><img src="images/ij-class.png" alt="Diagram relasi database" /></a>
+<p style="text-align: center;">Diagram relasi database</p>
+<h2>8. TSD: aturan perhitungan</h2>
+<ul><li>Subtotal = qty &times; harga.</li><li>Total = jumlah seluruh subtotal.</li><li>Kembalian = jumlah bayar &minus; total.</li><li>Stok baru = stok lama + qty pembelian, atau stok lama &minus; qty penjualan.</li><li>Barang ditandai jika stok di bawah stok minimum.</li></ul>
+<h2>9. Usulan pengembangan</h2>
+<ul><li>Menyimpan password dalam bentuk hash.</li><li>Memakai prepared statement untuk mencegah SQL injection.</li><li>Menyimpan head, detail, dan stok dalam satu database transaction.</li></ul>
+<h2>10. Skenario pengujian</h2>
+<div class="table-wrapper"><table><thead><tr><th>Skenario</th><th>Hasil yang diharapkan</th></tr></thead><tbody><tr><td>Password salah</td><td>Login ditolak</td></tr><tr><td>Jual 2 barang dari stok 10</td><td>Stok menjadi 8</td></tr><tr><td>Beli 5 barang saat stok 8</td><td>Stok menjadi 13</td></tr><tr><td>Bayar kurang dari total</td><td>Transaksi ditolak</td></tr><tr><td>Kasir membuka kelola pengguna</td><td>Akses ditolak</td></tr></tbody></table></div>
+</section>
+
+</div>
+
+<!-- Footer -->
+        <footer id="footer">
+            <section class="split contact">
+                <section>
+                    <h3>Phone</h3>
+                    <p>085156075138</p>
+                </section>
+                <section>
+                    <h3>Email</h3>
+                    <p>farrelru76@gmail.com</p>
+                </section>
+                <section>
+                    <h3>Social</h3>
+                    <ul class="icons alt">
+                        <li><a href="https://www.instagram.com/farrel_rt1" class="icon brands fa-instagram"><span
+                                    class="label">Instagram</span></a></li>
+                        <li><a href="https://github.com/farrelru76" class="icon brands fa-github"><span
+                                    class="label">GitHub</span></a></li>
+                        <li><a href="https://www.linkedin.com/in/farrel-rizki-utama-866849267"
+                                class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
+                    </ul>
+                </section>
+            </section>
+        </footer>
+
+        <!-- Copyright -->
+        <div id="copyright">
+            <ul>
+                <li>&copy; Farrel Rizki Utama</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/jquery.scrollex.min.js"></script>
+    <script src="assets/js/jquery.scrolly.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
